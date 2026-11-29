@@ -118,7 +118,7 @@
 <h2 align="center"> Contact me </h2>
 
 <div align="center">
-   <a href="https://www.linkedin.com/in/chris-luo-b4b350189/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>&nbsp
+   <a href="https://www.linkedin.com/in/chris-lo-cs/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>&nbsp
 </div>
 
 
