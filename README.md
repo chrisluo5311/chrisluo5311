@@ -40,8 +40,11 @@
   <tr>
     <td><b>ML/AI</b></td>
     <td>
-      Machine Learning, Deep Learning, Reinforcement Learning, NLP, Embeddings &amp; Vector Search,<br/>
-      Retrieval-Augmented Generation (RAG), Model Evaluation &amp; Benchmarking
+      <img src="https://img.shields.io/badge/LLM%20Fine--tuning-111111?style=for-the-badge&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Reinforcement%20Learning-111111?style=for-the-badge&logoColor=white"/>
+      <img src="https://img.shields.io/badge/RAG-111111?style=for-the-badge&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Computer%20Vision-111111?style=for-the-badge&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Model%20Evaluation-111111?style=for-the-badge&logoColor=white"/>
     </td>
   </tr>
 
