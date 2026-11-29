@@ -40,11 +40,11 @@
   <tr>
     <td><b>ML/AI</b></td>
     <td>
-      <img src="https://img.shields.io/badge/LLM%20Fine--tuning-111111?style=for-the-badge&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Reinforcement%20Learning-111111?style=for-the-badge&logoColor=white"/>
-      <img src="https://img.shields.io/badge/RAG-111111?style=for-the-badge&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Computer%20Vision-111111?style=for-the-badge&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Model%20Evaluation-111111?style=for-the-badge&logoColor=white"/>
+      <img src="https://img.shields.io/badge/LLM%20Fine--tuning-7C3AED?style=for-the-badge&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Reinforcement%20Learning-059669?style=for-the-badge&logoColor=white"/>
+      <img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Computer%20Vision-E11D48?style=for-the-badge&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Model%20Evaluation-D97706?style=for-the-badge&logoColor=white"/>
     </td>
   </tr>
 
