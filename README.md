@@ -62,11 +62,7 @@
      <td><b>LLM Models</b></td>
      <td>
        <img src="https://img.shields.io/badge/Qwen-4A90E2?style=for-the-badge&logoColor=white"/>
-       <img src="https://img.shields.io/badge/DeepSeek-111111?style=for-the-badge&logoColor=white"/>
-       <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-       <img src="https://img.shields.io/badge/Gemma-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
        <img src="https://img.shields.io/badge/LLaMA-0467DF?style=for-the-badge&logoColor=white"/>
-       <img src="https://img.shields.io/badge/Mistral-FF7000?style=for-the-badge&logoColor=white"/>
      </td>
   </tr>
 
